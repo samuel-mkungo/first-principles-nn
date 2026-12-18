@@ -20,7 +20,7 @@ b2 = np.zeros((1, 10))
 
 learning_rate = 0.9
 batch_size = 1000
-epochs = 15
+epochs = 20
 
 for epoch in range(epochs):
     # Shuffle the 60,000 images each epoch
@@ -58,7 +58,7 @@ for epoch in range(epochs):
         w2 -= learning_rate * dw2
         b2 -= learning_rate * db2
 
-    # Check accuracy on the 10,000 unseen text images after each epoch
+    # Check accuracy on the 10,000 unseen test images after each epoch
     z1_test = np.dot(x_test, w1) + b1
     a1_test = np.maximum(0, z1_test)
     z2_test = np.dot(a1_test, w2) + b2
