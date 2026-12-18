@@ -31,3 +31,87 @@ How each parameter in `mnist_nn.py` works and affects test accuracy on MNIST.
 ---
 
 ## 2.Architecture & Data Parameter
+
+### Hidden Layer Size (`128`)
+* **Code:** `w1 = np.random.randn(784, 128) * 0.1`
+* **Role:** `Number of neurons learning intermediate features (edges, loops, strokes).
+* **Impact:** `128` neurons gives enough capacity to hit -98% without heavy compute.
+
+## Weight Scale (`* 0.1`) & `np.random.seed(42)`
+* **Role:** Breaks neuron symmetry while keeping initial values small to avoid exploding/vanishing gradients. `seed(42)` ensures reproducible runs.
+### Input Normalization (`/255.0`)
+* **Code:** `x_train = train_data[:, 1:] / 255.0`
+* **Role:** Scales pixel values from `0-255` down to `0.0` - `1.0` so gradients stay stable.
+
+---
+
+# 3. Experiment Results
+```text
+epochs: 20 batch size: 1000 learning rate: 0.9
+epoch  1 / 20 | Test Accuracy: 91.84%
+epoch  2 / 20 | Test Accuracy: 94.05%
+epoch  3 / 20 | Test Accuracy: 95.17%
+epoch  4 / 20 | Test Accuracy: 95.36%
+epoch  5 / 20 | Test Accuracy: 96.08%
+epoch  6 / 20 | Test Accuracy: 96.34%
+epoch  7 / 20 | Test Accuracy: 96.58%
+epoch  8 / 20 | Test Accuracy: 96.83%
+epoch  9 / 20 | Test Accuracy: 96.89%
+epoch 10 / 20 | Test Accuracy: 96.99%
+epoch 11 / 20 | Test Accuracy: 97.12%
+epoch 12 / 20 | Test Accuracy: 97.30%
+epoch 13 / 20 | Test Accuracy: 97.36%
+epoch 14 / 20 | Test Accuracy: 97.45%
+epoch 15 / 20 | Test Accuracy: 97.39%
+epoch 16 / 20 | Test Accuracy: 97.27%
+epoch 17 / 20 | Test Accuracy: 97.51%
+epoch 18 / 20 | Test Accuracy: 97.65%
+epoch 19 / 20 | Test Accuracy: 97.43%
+epoch 20 / 20 | Test Accuracy: 97.59%
+```
+```text
+epochs: 20 batch size: 500 learning rate: 0.9
+epoch  1 / 20 | Test Accuracy: 93.17%
+epoch  2 / 20 | Test Accuracy: 95.26%
+epoch  3 / 20 | Test Accuracy: 96.34%
+epoch  4 / 20 | Test Accuracy: 96.70%
+epoch  5 / 20 | Test Accuracy: 97.00%
+epoch  6 / 20 | Test Accuracy: 97.07%
+epoch  7 / 20 | Test Accuracy: 97.17%
+epoch  8 / 20 | Test Accuracy: 97.33%
+epoch  9 / 20 | Test Accuracy: 97.40%
+epoch 10 / 20 | Test Accuracy: 97.50%
+epoch 11 / 20 | Test Accuracy: 97.47%
+epoch 12 / 20 | Test Accuracy: 97.67%
+epoch 13 / 20 | Test Accuracy: 97.69%
+epoch 14 / 20 | Test Accuracy: 97.62%
+epoch 15 / 20 | Test Accuracy: 97.74%
+epoch 16 / 20 | Test Accuracy: 97.63%
+epoch 17 / 20 | Test Accuracy: 97.65%
+epoch 18 / 20 | Test Accuracy: 97.70%
+epoch 19 / 20 | Test Accuracy: 97.72%
+epoch 20 / 20 | Test Accuracy: 97.73%
+```
+```text
+epochs: 20 batch size: 100 learning rate: 0.9
+epoch  1 / 20 | Test Accuracy: 95.11%
+epoch  2 / 20 | Test Accuracy: 96.41%
+epoch  3 / 20 | Test Accuracy: 97.17%
+epoch  4 / 20 | Test Accuracy: 96.98%
+epoch  5 / 20 | Test Accuracy: 97.52%
+epoch  6 / 20 | Test Accuracy: 96.87%
+epoch  7 / 20 | Test Accuracy: 97.73%
+epoch  8 / 20 | Test Accuracy: 97.62%
+epoch  9 / 20 | Test Accuracy: 97.49%
+epoch 10 / 20 | Test Accuracy: 97.87%
+epoch 11 / 20 | Test Accuracy: 97.71%
+epoch 12 / 20 | Test Accuracy: 97.77%
+epoch 13 / 20 | Test Accuracy: 97.99%
+epoch 14 / 20 | Test Accuracy: 97.90%
+epoch 15 / 20 | Test Accuracy: 97.95%
+epoch 16 / 20 | Test Accuracy: 97.93%
+epoch 17 / 20 | Test Accuracy: 97.99%
+epoch 18 / 20 | Test Accuracy: 97.98%
+epoch 19 / 20 | Test Accuracy: 98.00%
+epoch 20 / 20 | Test Accuracy: 97.94%
+```
