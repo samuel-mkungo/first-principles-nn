@@ -115,3 +115,95 @@ epoch 18 / 20 | Test Accuracy: 97.98%
 epoch 19 / 20 | Test Accuracy: 98.00%
 epoch 20 / 20 | Test Accuracy: 97.94%
 ```
+```text
+epochs: 20 batch size: 100 learning rate: 1
+epoch  1 / 20 | Test Accuracy: 95.76%
+epoch  2 / 20 | Test Accuracy: 96.12%
+epoch  3 / 20 | Test Accuracy: 96.70%
+epoch  4 / 20 | Test Accuracy: 96.97%
+epoch  5 / 20 | Test Accuracy: 97.42%
+epoch  6 / 20 | Test Accuracy: 97.26%
+epoch  7 / 20 | Test Accuracy: 97.31%
+epoch  8 / 20 | Test Accuracy: 97.62%
+epoch  9 / 20 | Test Accuracy: 97.44%
+epoch 10 / 20 | Test Accuracy: 97.77%
+epoch 11 / 20 | Test Accuracy: 97.56%
+epoch 12 / 20 | Test Accuracy: 97.80%
+epoch 13 / 20 | Test Accuracy: 97.63%
+epoch 14 / 20 | Test Accuracy: 97.59%
+epoch 15 / 20 | Test Accuracy: 97.77%
+epoch 16 / 20 | Test Accuracy: 97.76%
+epoch 17 / 20 | Test Accuracy: 97.89%
+epoch 18 / 20 | Test Accuracy: 97.95%
+epoch 19 / 20 | Test Accuracy: 97.91%
+epoch 20 / 20 | Test Accuracy: 97.88%
+```
+```text
+epochs: 20 batch size: 100 learning rate: 1
+epoch  1 / 20 | Test Accuracy: 95.76%
+epoch  2 / 20 | Test Accuracy: 96.12%
+epoch  3 / 20 | Test Accuracy: 96.70%
+epoch  4 / 20 | Test Accuracy: 96.97%
+epoch  5 / 20 | Test Accuracy: 97.42%
+epoch  6 / 20 | Test Accuracy: 97.26%
+epoch  7 / 20 | Test Accuracy: 97.31%
+epoch  8 / 20 | Test Accuracy: 97.62%
+epoch  9 / 20 | Test Accuracy: 97.44%
+epoch 10 / 20 | Test Accuracy: 97.77%
+epoch 11 / 20 | Test Accuracy: 97.56%
+epoch 12 / 20 | Test Accuracy: 97.80%
+epoch 13 / 20 | Test Accuracy: 97.63%
+epoch 14 / 20 | Test Accuracy: 97.59%
+epoch 15 / 20 | Test Accuracy: 97.77%
+epoch 16 / 20 | Test Accuracy: 97.76%
+epoch 17 / 20 | Test Accuracy: 97.89%
+epoch 18 / 20 | Test Accuracy: 97.95%
+epoch 19 / 20 | Test Accuracy: 97.91%
+epoch 20 / 20 | Test Accuracy: 97.88%
+
+C:\Users\mogul\Desktop\first principles>python -u "c:\Users\mogul\Desktop\first principles\mnist_nn.py"
+epochs: 20 batch size: 100 learning rate: 0.6
+epoch  1 / 20 | Test Accuracy: 95.29%
+epoch  2 / 20 | Test Accuracy: 96.65%
+epoch  3 / 20 | Test Accuracy: 97.39%
+epoch  4 / 20 | Test Accuracy: 97.15%
+epoch  5 / 20 | Test Accuracy: 97.56%
+epoch  6 / 20 | Test Accuracy: 97.54%
+epoch  7 / 20 | Test Accuracy: 97.72%
+epoch  8 / 20 | Test Accuracy: 97.80%
+epoch  9 / 20 | Test Accuracy: 97.44%
+epoch 10 / 20 | Test Accuracy: 97.83%
+epoch 11 / 20 | Test Accuracy: 97.75%
+epoch 12 / 20 | Test Accuracy: 97.97%
+epoch 13 / 20 | Test Accuracy: 97.88%
+epoch 14 / 20 | Test Accuracy: 97.94%
+epoch 15 / 20 | Test Accuracy: 97.90%
+epoch 16 / 20 | Test Accuracy: 97.94%
+epoch 17 / 20 | Test Accuracy: 98.01%
+epoch 18 / 20 | Test Accuracy: 97.98%
+epoch 19 / 20 | Test Accuracy: 98.01%
+epoch 20 / 20 | Test Accuracy: 98.11%
+```
+```text
+epochs: 20 batch size: 100 learning rate: 0.1
+epoch  1 / 20 | Test Accuracy: 91.72%
+epoch  2 / 20 | Test Accuracy: 93.75%
+epoch  3 / 20 | Test Accuracy: 95.03%
+epoch  4 / 20 | Test Accuracy: 95.69%
+epoch  5 / 20 | Test Accuracy: 96.07%
+epoch  6 / 20 | Test Accuracy: 96.29%
+epoch  7 / 20 | Test Accuracy: 96.76%
+epoch  8 / 20 | Test Accuracy: 97.05%
+epoch  9 / 20 | Test Accuracy: 97.04%
+epoch 10 / 20 | Test Accuracy: 97.22%
+epoch 11 / 20 | Test Accuracy: 97.18%
+epoch 12 / 20 | Test Accuracy: 97.53%
+epoch 13 / 20 | Test Accuracy: 97.60%
+epoch 14 / 20 | Test Accuracy: 97.59%
+epoch 15 / 20 | Test Accuracy: 97.66%
+epoch 16 / 20 | Test Accuracy: 97.66%
+epoch 17 / 20 | Test Accuracy: 97.69%
+epoch 18 / 20 | Test Accuracy: 97.78%
+epoch 19 / 20 | Test Accuracy: 97.71%
+epoch 20 / 20 | Test Accuracy: 97.76%
+```
