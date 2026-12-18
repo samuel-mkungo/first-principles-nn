@@ -34,7 +34,7 @@ Input Image (28 X 28) ----> Flattened Vector (784)
 
 ## Training progression
 
-Evaluated on 10,000 unseen test images after each full pass over the 60,000 image training set (`batch_size = 1000`, `learing_rate = 0.9`):
+Evaluated on 10,000 unseen test images after each full pass over the 60,000 image training set (`batch_size = 1000`, `learning_rate = 0.9`):
 ```text
 epoch  1 / 15 | Test Accuracy: 91.84%
 epoch  2 / 15 | Test Accuracy: 94.05%
