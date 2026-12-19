@@ -31,7 +31,7 @@ Input Image (28 X 28) ----> Flattened Vector (784)
 
 ## Training progression
 
-Evaluated on 10,000 unseen test images after each full pass over the 60,000 image training set (`batch_size = 100`, `learning_rate = 0.6`, `epoch=80`):
+Evaluated on 10,000 unseen test images after each full pass over the 60,000 image training set (`batch_size = 100`, `learning_rate = 0.6`, `epoch=80`). For detailed tuning insights and experiment runs, see the **[Hyperparametes & Model Parameters Guide](./HYPERPARAMETERS.md)**.
 <details>
 <summary><strong>Click to expand full 80-epoch training log</strong></summary>
 
@@ -126,16 +126,17 @@ epoch 80 / 80 | Test Accuracy: 98.25%
 
 ```text
 first-principles/
-|----mnist_nn.py    # Pure Numpy neural network implementation
-|----README.md      # Project overview, architecture, and training results.
-|----mnist_train.py # Training dataset (not tracked in Git)
-|----mnist_test.csv # Test dataset (not tracked in Git)
+|----mnist_nn.py        # Pure Numpy neural network implementation
+|----README.md          # Project overview, architecture, and training results.
+|----HYPERPARAMETERS.md # Detailed tuning guide and experiment logs
+|----mnist_train.py     # Training dataset (not tracked in Git)
+|----mnist_test.csv     # Test dataset (not tracked in Git)
 ```
 
 ## Quick Start
 1. **Clone the repository**
 ```bash
-git clone https://github.com
+git clone https://github.com/samuel-mwadali/first-principle-nn.git
 cd first-principles-nn
 ```
 2. **Install Numpy**
