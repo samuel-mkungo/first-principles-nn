@@ -37,7 +37,7 @@ How each parameter in `mnist_nn.py` works and affects test accuracy on MNIST.
 * **Role:** `Number of neurons learning intermediate features (edges, loops, strokes).
 * **Impact:** `128` neurons gives enough capacity to hit -98% without heavy compute.
 
-### Weight Scale (`* 0.1`) & `np.random.seed(42)`
+### Weight Scale (`* 0.1`) & `np.random.seed(128)`
 * **Role:** Breaks neuron symmetry while keeping initial values small to avoid exploding/vanishing gradients. `seed(128)` ensures reproducible runs.
 ### Input Normalization (`/255.0`)
 * **Code:** `x_train = train_data[:, 1:] / 255.0`
@@ -46,6 +46,11 @@ How each parameter in `mnist_nn.py` works and affects test accuracy on MNIST.
 ---
 
 ## 3. Experiment Results
+
+<details>
+
+<summary><strong>Click to view raw terminal logs</strong><summary>
+
 ```text
 epochs: 20 batch size: 1000 learning rate: 0.9
 epoch  1 / 20 | Test Accuracy: 91.84%
@@ -68,8 +73,8 @@ epoch 17 / 20 | Test Accuracy: 97.51%
 epoch 18 / 20 | Test Accuracy: 97.65%
 epoch 19 / 20 | Test Accuracy: 97.43%
 epoch 20 / 20 | Test Accuracy: 97.59%
-```
-```text
+
+
 epochs: 20 batch size: 500 learning rate: 0.9
 epoch  1 / 20 | Test Accuracy: 93.17%
 epoch  2 / 20 | Test Accuracy: 95.26%
@@ -91,8 +96,8 @@ epoch 17 / 20 | Test Accuracy: 97.65%
 epoch 18 / 20 | Test Accuracy: 97.70%
 epoch 19 / 20 | Test Accuracy: 97.72%
 epoch 20 / 20 | Test Accuracy: 97.73%
-```
-```text
+
+
 epochs: 20 batch size: 100 learning rate: 0.9
 epoch  1 / 20 | Test Accuracy: 95.11%
 epoch  2 / 20 | Test Accuracy: 96.41%
@@ -114,31 +119,8 @@ epoch 17 / 20 | Test Accuracy: 97.99%
 epoch 18 / 20 | Test Accuracy: 97.98%
 epoch 19 / 20 | Test Accuracy: 98.00%
 epoch 20 / 20 | Test Accuracy: 97.94%
-```
-```text
-epochs: 20 batch size: 100 learning rate: 1
-epoch  1 / 20 | Test Accuracy: 95.76%
-epoch  2 / 20 | Test Accuracy: 96.12%
-epoch  3 / 20 | Test Accuracy: 96.70%
-epoch  4 / 20 | Test Accuracy: 96.97%
-epoch  5 / 20 | Test Accuracy: 97.42%
-epoch  6 / 20 | Test Accuracy: 97.26%
-epoch  7 / 20 | Test Accuracy: 97.31%
-epoch  8 / 20 | Test Accuracy: 97.62%
-epoch  9 / 20 | Test Accuracy: 97.44%
-epoch 10 / 20 | Test Accuracy: 97.77%
-epoch 11 / 20 | Test Accuracy: 97.56%
-epoch 12 / 20 | Test Accuracy: 97.80%
-epoch 13 / 20 | Test Accuracy: 97.63%
-epoch 14 / 20 | Test Accuracy: 97.59%
-epoch 15 / 20 | Test Accuracy: 97.77%
-epoch 16 / 20 | Test Accuracy: 97.76%
-epoch 17 / 20 | Test Accuracy: 97.89%
-epoch 18 / 20 | Test Accuracy: 97.95%
-epoch 19 / 20 | Test Accuracy: 97.91%
-epoch 20 / 20 | Test Accuracy: 97.88%
-```
-```text
+
+
 epochs: 20 batch size: 100 learning rate: 1
 epoch  1 / 20 | Test Accuracy: 95.76%
 epoch  2 / 20 | Test Accuracy: 96.12%
@@ -161,7 +143,30 @@ epoch 18 / 20 | Test Accuracy: 97.95%
 epoch 19 / 20 | Test Accuracy: 97.91%
 epoch 20 / 20 | Test Accuracy: 97.88%
 
-C:\Users\mogul\Desktop\first principles>python -u "c:\Users\mogul\Desktop\first principles\mnist_nn.py"
+
+epochs: 20 batch size: 100 learning rate: 1
+epoch  1 / 20 | Test Accuracy: 95.76%
+epoch  2 / 20 | Test Accuracy: 96.12%
+epoch  3 / 20 | Test Accuracy: 96.70%
+epoch  4 / 20 | Test Accuracy: 96.97%
+epoch  5 / 20 | Test Accuracy: 97.42%
+epoch  6 / 20 | Test Accuracy: 97.26%
+epoch  7 / 20 | Test Accuracy: 97.31%
+epoch  8 / 20 | Test Accuracy: 97.62%
+epoch  9 / 20 | Test Accuracy: 97.44%
+epoch 10 / 20 | Test Accuracy: 97.77%
+epoch 11 / 20 | Test Accuracy: 97.56%
+epoch 12 / 20 | Test Accuracy: 97.80%
+epoch 13 / 20 | Test Accuracy: 97.63%
+epoch 14 / 20 | Test Accuracy: 97.59%
+epoch 15 / 20 | Test Accuracy: 97.77%
+epoch 16 / 20 | Test Accuracy: 97.76%
+epoch 17 / 20 | Test Accuracy: 97.89%
+epoch 18 / 20 | Test Accuracy: 97.95%
+epoch 19 / 20 | Test Accuracy: 97.91%
+epoch 20 / 20 | Test Accuracy: 97.88%
+
+
 epochs: 20 batch size: 100 learning rate: 0.6
 epoch  1 / 20 | Test Accuracy: 95.29%
 epoch  2 / 20 | Test Accuracy: 96.65%
@@ -183,8 +188,8 @@ epoch 17 / 20 | Test Accuracy: 98.01%
 epoch 18 / 20 | Test Accuracy: 97.98%
 epoch 19 / 20 | Test Accuracy: 98.01%
 epoch 20 / 20 | Test Accuracy: 98.11%
-```
-```text
+
+
 epochs: 20 batch size: 100 learning rate: 0.1
 epoch  1 / 20 | Test Accuracy: 91.72%
 epoch  2 / 20 | Test Accuracy: 93.75%
@@ -206,9 +211,9 @@ epoch 17 / 20 | Test Accuracy: 97.69%
 epoch 18 / 20 | Test Accuracy: 97.78%
 epoch 19 / 20 | Test Accuracy: 97.71%
 epoch 20 / 20 | Test Accuracy: 97.76%
-```
+
 i have changed seed to 128 from 42
-```text
+
 epochs: 20 batch size: 100 learning rate: 0.6
 epoch  1 / 20 | Test Accuracy: 95.61%
 epoch  2 / 20 | Test Accuracy: 96.98%
@@ -230,8 +235,8 @@ epoch 17 / 20 | Test Accuracy: 98.11%
 epoch 18 / 20 | Test Accuracy: 98.14%
 epoch 19 / 20 | Test Accuracy: 98.12%
 epoch 20 / 20 | Test Accuracy: 98.12%
-```
-```text
+
+
 epochs: 40 batch size: 100 learning rate: 0.6
 epoch  1 / 40 | Test Accuracy: 95.61%
 epoch  2 / 40 | Test Accuracy: 96.98%
@@ -274,3 +279,5 @@ epoch 38 / 40 | Test Accuracy: 98.14%
 epoch 39 / 40 | Test Accuracy: 98.20%
 epoch 40 / 40 | Test Accuracy: 98.21%
 ```
+
+</details>
