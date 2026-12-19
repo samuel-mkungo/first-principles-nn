@@ -136,7 +136,7 @@ first-principles/
 ## Quick Start
 1. **Clone the repository**
 ```bash
-git clone https://github.com/samuel-mwadali/first-principle-nn.git
+git clone https://github.com/samuel-mkungo/first-principle-nn.git
 cd first-principles-nn
 ```
 2. **Install Numpy**
